@@ -119,7 +119,7 @@ app.use((error, req, res, next) => {
   res.status(500).json({ error: "Serverdə xəta baş verdi" });
 });
 
-app.listen(3000, "127.0.0.1", () => {
+app.listen(3000, "0.0.0.0", () => {
   console.log("Backend 3000 portunda işləyir");
 });
 
